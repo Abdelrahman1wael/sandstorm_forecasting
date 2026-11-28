@@ -1,0 +1,11 @@
+Feature,Train_Mean,Test_Mean,Z_Shift,PSI
+dust_rate_4320h,0.0789,0.0119,-1.82,7.844
+dust_rate_720h,0.0755,0.0092,-1.046,5.202
+sat_dust_column_mass,100.5888,708.0374,14.071,2.644
+nwp_bias_proxy,9.8532,26.443,1.802,1.031
+sat_retrieved_pm10_detrended_z,-0.0238,0.2489,0.24,0.987
+nwp_cams_pm10_detrended_z,-0.0238,0.2489,0.24,0.987
+era5_soil_moisture_0_to_7cm,0.0155,0.0148,-0.023,0.538
+phys_vpd_kpa_roll168h,3.1322,3.4484,0.181,0.268
+sin_doy,0.0004,-0.2123,-0.299,0.1
+phys_shamal_alignment,-0.571,-0.7869,-0.019,0.026
